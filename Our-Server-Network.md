@@ -14,6 +14,5 @@ Then Miniservers is the right Mini Server For You!
 
 **Wanna Test Viruses?**
 Then Virus Hub is the right server for you!
-⚠️ There is no rules ⚠️ 
 ⚠️ *Files in the server may be dangerous for your computer.** ⚠️  
 📎  https://discord.gg/JQRmNtf
